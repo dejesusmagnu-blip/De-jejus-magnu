@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tet">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Ita nia Naran</title>
+<style>
+  :root{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#e2e8f0;
+    --accent:#38bdf8;
+  }
+  *{margin:0; padding:0; box-sizing:border-box; font-family: system-ui, sans-serif;}
+  body{background:var(--bg); color:var(--text); line-height:1.6;}
+  header{padding:60px 20px; text-align:center; background:linear-gradient(135deg,#0f172a,#1e293b);}
+  header img{width:140px; height:140px; border-radius:50%; object-fit:cover; border:3px solid var(--accent);}
+  header h1{margin-top:15px; font-size:2rem;}
+  header p{color:#94a3b8;}
+  nav{margin-top:20px;}
+  nav a{color:var(--text); text-decoration:none; margin:0 10px; padding:8px 12px; border-radius:8px;}
+  nav a:hover{background:var(--accent); color:#0f172a;}
+  section{max-width:900px; margin:40px auto; padding:0 20px;}
+  .card{background:var(--card); padding:25px; border-radius:16px; margin-bottom:20px;}
+  h2{color:var(--accent); margin-bottom:10px;}
+  .skills span{display:inline-block; background:#334155; padding:6px 12px; border-radius:20px; margin:5px;}
+  .project{display:flex; gap:15px; flex-wrap:wrap;}
+  .project div{background:#334155; padding:15px; border-radius:12px; flex:1 1 250px;}
+  button{background:var(--accent); color:#0f172a; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; font-weight:bold;}
+  button:hover{opacity:0.9;}
+  footer{text-align:center; padding:20px; color:#94a3b8; font-size:0.9rem;}
+  #msg{margin-top:10px; color:var(--accent);}
+</style>
+</head>
+<body>
+
+<header>
+  <img src="https://via.placeholder.com/140" alt="Ita nia foto">
+  <h1>Olás, hau naran [Tau Ita nia Naran]</h1>
+  <p>Web Developer | HTML, CSS, JavaScript</p>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#abiliedade">Abiliedade</a>
+    <a href="#projetu">Projetu</a>
+    <a href="#kontaktu">Kontaktu</a>
+  </nav>
+</header>
+
+<section id="sobre" class="card">
+  <h2>Tung ba Hau</h2>
+  <p>Hau web developer husi Timor-Leste. Hau gosta kria website ne'ebé simples, furak no responsive. Hau sempre aprende teknologia foun atu ajuda negosiu no komunidade iha online.</p>
+</section>
+
+<section id="abiliedade" class="card">
+  <h2>Abiliedade</h2>
+  <div class="skills">
+    <span>HTML5</span>
+    <span>CSS3</span>
+    <span>JavaScript</span>
+    <span>Responsive Design</span>
+    <span>Git</span>
+  </div>
+</section>
+
+<section id="projetu" class="card">
+  <h2>Projetu Resente</h2>
+  <div class="project">
+    <div>
+      <h3>Website Loja Online</h3>
+      <p>Kria loja simples ho katalogu produtu no form kontaktu.</p>
+    </div>
+    <div>
+      <h3>Portfolio Fotografia</h3>
+      <p>Galeri foto responsive ba fotografo local.</p>
+    </div>
+  </div>
+</section>
+
+<section id="kontaktu" class="card">
+  <h2>Kontaktu</h2>
+  <p>Email: <a href="mailto:ita@email.com" style="color:var(--accent)">ita@email.com</a></p>
+  <p>WhatsApp: +670 XXXX XXXX</p>
+  <button id="btn">Haruka Mensajen</button>
+  <div id="msg"></div>
+</section>
+
+<footer>
+  <p>© 2026 [Tau Ita nia Naran]. Kria ho Tetun no Saran.</p>
+</footer>
+
+<script>
+  const btn = document.getElementById('btn');
+  const msg = document.getElementById('msg');
+  btn.addEventListener('click', () => {
+    msg.textContent = "Obrigadu! Hau sei responde lalais.";
+    setTimeout(() => {msg.textContent = "";}, 3000);
+  });
+</script>
+
+</body>
+</html>
